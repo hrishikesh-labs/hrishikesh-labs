@@ -1,19 +1,12 @@
 
 <div align="center">
 
-# HRISHIKESH LABS
-
-**ENGINEERING · TECHNOLOGY · INNOVATION**
-
-*Engineering meets technology.*
-
-![Engineering](https://img.shields.io/badge/Engineering-AEC-2563EB?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Focus-Automation-0D9488?style=for-the-badge)
-![Innovation](https://img.shields.io/badge/Mindset-Innovation-7C3AED?style=for-the-badge)
+  <img src="./banner.png" alt="Hrishikesh Labs" width="100%">
 
 </div>
 
 ---
+
 
 ## About Me
 
